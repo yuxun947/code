@@ -2,6 +2,10 @@
 
 一款免安裝、可離線開啟的單頁靶場遊戲。30 秒內點擊移動標靶取得分數；每次點擊都會計入命中率。
 
+## 線上遊玩
+
+https://yuxun947.github.io/code/
+
 ## 開始遊戲
 
 直接在瀏覽器開啟 `index.html`，按「開始訓練」即可遊玩。不需要安裝套件或啟動伺服器。
@@ -15,4 +19,4 @@
 
 ## 技術
 
-使用原生 HTML、CSS 與 JavaScript，沒有外部依賴或網路請求。
+使用原生 HTML、CSS 與 JavaScript，沒有外部依賴。GitHub Actions 會將遊戲頁面發布到 GitHub Pages。
