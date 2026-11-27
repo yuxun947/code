@@ -20,4 +20,4 @@
 - **適用範圍：** GitHub Pages 上沒有框架、沒有伺服器需求的靜態網站或小型遊戲。
 - **作法：** 以 `push` 到預設分支觸發部署；權限最小化為 `contents: read`、`pages: write`、`id-token: write`，只把公開頁面所需檔案複製到發佈目錄。
 - **限制：** 首次部署仍仰賴帳號 Pages 權限與 GitHub Actions 可執行；完成 push 不代表站點已上線，須等待 workflow 成功並確認發布網址可讀取。
-- **補充：** `actions/configure-pages` 的 `enablement` 選項無法以工作流程的 `GITHUB_TOKEN` 建立 Pages 站點。首次開站須由管理者在 Settings > Pages 指定 GitHub Actions，或以管理者認證預先建立；部署 workflow 不應為此加入長期高權限 token。
+- **補充：** `actions/configure-pages` 的 `enablement` 選項無法以工作流程的 `GITHUB_TOKEN` 建立 Pages 站點。首次開站須由管理者在 Settings > Pages 指定 GitHub Actions，或以管理者認證預先建立；部署 workflow 不應為此加入長期高權限 token。使用目前的 `actions/deploy-pages@v5` 可透過 Actions artifact client 取得部署成品，不需額外授予 `actions: read`；保留一個完成中的部署，避免新版發布中途被取消。
